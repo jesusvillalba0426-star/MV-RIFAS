@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MV Rifas</title><link rel="stylesheet" href="styles.css">
+</head><body>
+<header><div class="brands"><span>MV MERCHS</span><span>MV SOLUTIONS</span><b>MV RIFAS</b><span>MV WESTER</span><a href="admin.html">ADMINISTRAR</a></div></header>
+<main>
+<section class="hero">
+  <div><small>RIFA ACTIVA</small><h1 id="title">MV RIFAS</h1><h2 id="subtitle">PREMIO PRINCIPAL</h2><p id="description"></p><a href="#tickets" class="cta">ELEGIR NÚMEROS</a></div>
+  <div class="photo"><img id="image"><span id="fallback">AGREGA LA FOTO DEL PREMIO</span></div>
+</section>
+<section class="features"><div>100% CONFIABLE</div><div>NÚMEROS EN TIEMPO REAL</div><div>ATENCIÓN POR WHATSAPP</div></section>
+<section class="content">
+<aside>
+ <div class="card"><h3>PREMIOS</h3><div id="prizes"></div></div>
+ <div class="card"><h3>DATOS</h3><p>Precio: <b id="price">$20</b></p><p>Fecha: <b id="date">Por definir</b></p></div>
+</aside>
+<div class="card tickets" id="tickets">
+ <div class="top"><div><h3>SELECCIONA TUS NÚMEROS</h3><p id="availability">Cargando...</p></div><div class="legend">🟢 Disponible 🟡 Apartado 🔴 Vendido</div></div>
+ <div class="tools"><input id="search" type="number" placeholder="Buscar número"><button id="random">ALEATORIO</button><button id="clear">LIMPIAR</button></div>
+ <div id="grid" class="grid"></div>
+ <div class="summary"><div><small>SELECCIONADOS</small><div id="chips"></div></div><strong id="total">$0 MXN</strong></div>
+ <button id="reserve" class="reserve">APARTAR POR WHATSAPP</button>
+</div>
+</section>
+</main>
+<div id="modal" class="modal hidden"><div class="box"><button id="close">×</button><h2>APARTAR BOLETOS</h2><p id="modalNumbers"></p><input id="name" placeholder="Nombre completo"><input id="phone" maxlength="10" placeholder="Teléfono de 10 dígitos"><button id="confirm" class="reserve">CONFIRMAR APARTADO</button></div></div>
+<div id="toast" class="toast hidden"></div>
+<script type="module" src="app.js"></script>
+</body></html>
